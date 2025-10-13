@@ -1,4 +1,4 @@
-// Genera un secreto de N=6 dígitos (permite repetidos, como en muchas variantes modernas)
+// Generador
 export function newSecret(len = 6, alphabet = "0123456789") {
   let s = "";
   for (let i = 0; i < len; i++) {
@@ -7,7 +7,6 @@ export function newSecret(len = 6, alphabet = "0123456789") {
   return s;
 }
 
-// Calcula blacks (posición+valor correctos) y whites (valor correcto, posición incorrecta) sin doble conteo
 export function score(guess, secret) {
   const n = secret.length;
   let blacks = 0;
